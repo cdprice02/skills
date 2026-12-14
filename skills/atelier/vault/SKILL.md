@@ -1,6 +1,6 @@
 ---
 name: vault
-description: Search, read, and capture notes in the Obsidian vault at $OBSIDIAN_VAULT. Use when the task needs prior context (a project, acronym, past decision, meeting, or person not in the repo), or when something worth keeping was just found: a tool evaluation, troubleshooting pattern, design decision, or project insight.
+description: "Search, read, and capture notes in the Obsidian vault at $OBSIDIAN_VAULT. Use when the task needs prior context (a project, acronym, past decision, meeting, or person not in the repo), or when something worth keeping was just found: a tool evaluation, troubleshooting pattern, design decision, or project insight."
 ---
 
 # Obsidian vault
