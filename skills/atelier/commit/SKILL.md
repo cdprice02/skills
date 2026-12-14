@@ -15,8 +15,7 @@ commit point and the message you would use, and keep working.
 
 - A repo whose changes land through PRs: never commit on its default branch.
   Branch first as `type/short-slug` (`fix/dangling-skill-links`).
-- Personal config repos (`~/.nix-atelier/config/claude`, `config/skills`) and
-  a repo with no remote: commit on the current branch.
+- A repo with no remote: commit on the current branch.
 - A worktree branch with a generated name (`worktree-agent-ad38e685`): rename
   it to `type/short-slug` before pushing.
 - Hold every push until open design questions are answered; commit mechanical
